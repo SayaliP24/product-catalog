@@ -1,0 +1,32 @@
+
+body {
+  background-color: #f8f9fa;
+}
+
+
+.card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+
+.btn-add {
+  background-color: #28a745;
+  color: white;
+  font-weight: bold;
+}
+.btn-add:hover {
+  background-color: #218838;
+}
+
+.btn-remove {
+  background-color: #dc3545;
+  color: white;
+  font-weight: bold;
+}
+.btn-remove:hover {
+  background-color: #c82333;
+}
